@@ -1,0 +1,10 @@
+flask
+openai
+assemblyai
+requests
+pydub
+torchaudio
+rapidfuzz
+weasyprint
+python-docx
+markdown
